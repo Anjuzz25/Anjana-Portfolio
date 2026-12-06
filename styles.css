@@ -91,6 +91,12 @@ nav a { font-size: 12px; }
 .project-visual { height: 100px; margin-bottom: 15px; border-radius: 9px; }
 .project-visual span { font-size: 34px; }
 .project-visual:before { width: 130px; height: 60px; }
+.project-visual { height: 172px; background:#0b1021; }
+.project-visual:before { display:none; }
+.project-visual img { display:block; width:100%; height:100%; object-fit:cover; border-radius:inherit; transition:transform .45s ease; }
+.project-card:hover .project-visual img { transform:scale(1.045); }
+@media(max-width:740px) { .project-visual { height:190px; } }
+@media(max-width:460px) { .project-visual { height:180px; } }
 .project-card h3 { font-size: 19px; margin-bottom: 9px; }
 .project-card h3 span { font-size: 13px; }
 .project-card p { font-size: 13px; line-height: 1.7; }
