@@ -228,3 +228,86 @@ nav a[aria-current="location"]:after { content:"";position:absolute;left:0;right
   .reveal { opacity:1;transform:none; }
 }
 
+/* Section art pass: distinct full-width compositions echoing the supplied showcase. */
+.hero-panel { isolation:isolate; }
+.hero-panel:after { content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; background:radial-gradient(ellipse at 72% 52%,rgba(26,31,99,.26),transparent 48%),linear-gradient(90deg,rgba(4,7,17,.32),transparent 60%); }
+.hero-cosmos-image { position:absolute; inset:0 0 0 31%; z-index:0; width:69%; height:100%; object-fit:cover; opacity:.76; mix-blend-mode:screen; pointer-events:none; }
+.hero-copy,.hero-art,.hero-scroll { position:relative; z-index:1; }
+.hero-art { background:radial-gradient(ellipse at 51% 50%,rgba(7,12,33,.1),transparent 70%); }
+.hero-panel .orbit { border-color:rgba(122,102,255,.62); box-shadow:0 0 25px rgba(101,81,235,.12),inset 0 0 25px rgba(35,154,231,.09); }
+.hero-panel .core { background:radial-gradient(circle at 35% 25%,#273969,#101a36 56%,#080d1c); box-shadow:0 0 26px #4359d880,0 0 95px #5147eb83,inset 0 0 20px #9e82ff40; }
+.hero-panel .topper-orbit { border-color:#a779ff; box-shadow:0 0 30px #9458ff5c,inset 0 0 21px #7d52db30; }
+.about-layout { grid-template-columns:1.2fr minmax(300px,.8fr); }
+.about-copy { order:1; }
+.about-photo { order:2; justify-self:end; width:min(100%,420px); aspect-ratio:1; }
+.about-photo img { object-position:center 34%; }
+.academic-facts { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.about-panel { background:radial-gradient(ellipse at 82% 47%,rgba(77,61,163,.2),transparent 35%),linear-gradient(105deg,#050916,#090c1b 64%,#070a17); }
+.skills-panel { position:relative; }
+.skill-grid { position:relative; z-index:2; max-width:790px; margin-left:max(0px,calc((100% - 1160px)/2)); margin-right:auto; }
+.skill-orb { width:min(34vw,410px); height:min(34vw,410px); right:max(5vw,calc((100% - 1200px)/2)); bottom:9%; opacity:.98; z-index:1; }
+.skill-orb img { display:block; width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 0 38px #7658ff57); }
+.projects-panel { background:radial-gradient(ellipse at 50% 2%,rgba(86,57,163,.2),transparent 49%),linear-gradient(105deg,#070a15,#090b17 55%,#070a16); }
+.projects-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+.project-card { padding:16px; min-height:440px; display:flex; flex-direction:column; }
+.project-visual { height:clamp(130px,13vw,180px); margin:-1px -1px 13px; }
+.project-card h3 span { display:block; margin-top:4px; }
+.project-card p { flex:1; }
+.research-panel { position:relative; isolation:isolate; background:radial-gradient(ellipse at 83% 60%,rgba(68,49,142,.24),transparent 40%),linear-gradient(110deg,#060a15,#080c19); }
+.research-panel:after { content:""; position:absolute; z-index:-1; right:2%; bottom:-4%; width:min(40vw,520px); height:80%; background:url("research-brain.svg") center/contain no-repeat; opacity:.79; pointer-events:none; }
+.research-list { position:relative; z-index:1; }
+.research-item { background:linear-gradient(150deg,rgba(14,18,40,.9),rgba(7,12,24,.92)); border-color:rgba(106,129,179,.32); }
+.experience-panel { background:radial-gradient(ellipse at 88% 68%,rgba(48,89,150,.18),transparent 35%),linear-gradient(110deg,#070a15,#080b16); }
+.timeline-caption,.beyond-caption { max-width:1160px; margin:4px auto 17px; color:#c8d2e4; font-size:16px; font-weight:650; }
+.experience-list { max-width:1160px; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 28px; }
+.experience-item { min-height:142px; grid-template-columns:128px 1fr; gap:17px; padding:20px 12px 18px 28px; background:linear-gradient(100deg,rgba(10,17,31,.22),rgba(13,19,36,.36)); }
+.experience-item h3 { color:#f0f5ff; }
+.experience-item h4 { color:#71dafa; }
+.beyond-caption { margin-top:38px; }
+.beyond-grid { max-width:1160px; grid-template-columns:repeat(5,minmax(0,1fr)); }
+.beyond-card { border:1px solid rgba(92,124,174,.28); background:linear-gradient(145deg,rgba(16,20,40,.94),rgba(7,12,24,.95)); }
+.achievement-panel { position:relative; isolation:isolate; }
+.achievement-layout { position:relative; z-index:1; grid-template-columns:minmax(270px,.72fr) 1fr minmax(170px,.44fr); }
+.achievement-crystal { position:relative; right:auto; bottom:auto; width:100%; height:250px; }
+.achievement-crystal img { height:100%; width:100%; object-fit:contain; filter:drop-shadow(0 0 30px #8458ff71); }
+.contact-panel { isolation:isolate; }
+.contact-globe { width:min(33vw,410px); height:min(33vw,410px); right:max(7%,calc((100% - 1160px)/2)); bottom:12%; opacity:.98; }
+.contact-globe img { width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 0 34px #2878ff52); }
+.contact-links { position:relative; z-index:2; }
+@media(max-width:1120px) {
+ .projects-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .project-card { min-height:400px; }
+ .skill-grid { max-width:65%; }
+ .skill-orb { right:2%; width:32vw; height:32vw; }
+ .beyond-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+ .achievement-layout { grid-template-columns:minmax(260px,.75fr) 1fr; }
+ .achievement-crystal { position:absolute; width:210px; right:-5%; bottom:-17%; opacity:.55; z-index:-1; }
+}
+@media(max-width:740px) {
+ .hero-cosmos-image { inset:23% -24% 0 17%; width:107%; height:74%; opacity:.52; }
+ .hero-art { overflow:hidden; }
+ .about-layout { grid-template-columns:1fr; }
+ .about-photo { order:1; justify-self:center; width:min(100%,340px); }
+ .about-copy { order:2; }
+ .skill-grid { max-width:100%; }
+ .skill-orb { right:-5%; bottom:0; width:190px; height:190px; opacity:.31; }
+ .projects-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .project-card { min-height:410px; padding:14px; }
+ .project-visual { height:150px; }
+ .research-panel:after { right:-12%; width:60vw; opacity:.3; }
+ .experience-list { grid-template-columns:1fr; }
+ .experience-item { min-height:auto; grid-template-columns:120px 1fr; }
+ .beyond-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .contact-globe { width:180px; height:180px; opacity:.42; }
+}
+@media(max-width:460px) {
+ .projects-grid { grid-template-columns:1fr; }
+ .project-card { min-height:0; }
+ .project-card p { flex:none; }
+ .project-visual { height:190px; }
+ .beyond-grid { grid-template-columns:1fr 1fr; }
+ .experience-item { grid-template-columns:1fr; gap:5px; }
+ .achievement-layout { grid-template-columns:1fr; }
+ .achievement-crystal { width:140px; height:180px; opacity:.35; }
+}
+

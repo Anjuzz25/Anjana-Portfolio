@@ -2,16 +2,16 @@
 window.PORTFOLIO = {
   links: { email: "anjanasunil1909@gmail.com", linkedin: "https://www.linkedin.com/in/anjana-s-b0b7a6281", github: "", resume: "" },
   skills: [
-    { title: "Programming & Data", items: ["Python", "SQL", "NumPy", "Pandas"] },
-    { title: "Machine Learning & AI", items: ["Machine Learning", "Deep Learning", "Computer Vision", "NLP", "Scikit-learn", "TensorFlow / Keras"] },
-    { title: "AI Application Development", items: ["Flask", "Streamlit", "AI-powered applications", "Model integration"] },
-    { title: "Tools & Technologies", items: ["Git", "GitHub", "VS Code", "Ollama"] }
+    { title: "Programming & Data", items: ["Python", "Java", "SQL", "OOP", "NumPy", "Pandas"] },
+    { title: "AI & Machine Learning", items: ["Machine Learning", "Deep Learning", "Computer Vision", "CNNs", "Transfer Learning", "TensorFlow", "Scikit-learn"] },
+    { title: "Development", items: ["HTML · CSS · JavaScript", "React", "TypeScript", "Flask", "FastAPI", "Streamlit", "NLTK"] },
+    { title: "GenAI & Tools", items: ["Prompt Engineering", "Ollama", "Gemma", "Git · GitHub", "VS Code", "Jupyter"] }
   ],
   projects: [
-    { name: "ResumeAI", subtitle: "AI-powered resume tailoring", status: "In development", description: "A local-first application that analyzes a resume against a job description to generate tailored resume content and relevant follow-up questions.", focus: "Local LLM integration with a privacy-aware workflow.", image: "project-resumeai.svg", imageAlt: "Concept illustration of a resume document being matched to a job description", tech: ["React", "TypeScript", "FastAPI", "Python", "Ollama"], repo: "" },
-    { name: "KTU Mate", subtitle: "AI Manglish academic assistant", status: "In development · Team project", description: "An academic assistant concept for KTU students, structured around semesters, subjects, modules, and topics.", focus: "Planned: notes, Manglish explanations, voice interaction, whiteboard-style explanations, doubt clarification, and mark-based questions.", image: "project-ktu-mate.svg", imageAlt: "Concept illustration of study notes, a book, and an AI chat bubble", tech: ["AI", "Education", "Manglish"], repo: "" },
-    { name: "Plant Disease Detection", subtitle: "Image classification & explainability", status: "Project", description: "A computer vision project exploring plant disease classification with a Streamlit interface.", focus: "Experiments include SVM and MobileNetV2; reported results are approximately 88–90% across developed experiments, with model-specific metrics to be confirmed before publication.", image: "project-plant-disease.svg", imageAlt: "Concept illustration of a leaf under a computer vision scan", tech: ["Python", "MobileNetV2", "SVM", "Grad-CAM", "Streamlit"], repo: "" },
-    { name: "Fake Review Detection", subtitle: "Text classification", status: "Project", description: "A machine learning project that classifies potentially fake product reviews through text preprocessing and model evaluation.", focus: "TF-IDF features with Logistic Regression; no unverified accuracy claim.", image: "project-review-detection.svg", imageAlt: "Concept illustration of a product review being checked for suspicious language", tech: ["Python", "TF-IDF", "Logistic Regression", "Streamlit"], repo: "" }
+    { name: "ResumeAI", subtitle: "AI-powered resume tailoring", status: "In Progress", description: "A resume assistant that extracts details from PDF and DOCX files, compares them with a job description, and suggests tailored content and skills.", focus: "Built with a React and TypeScript interface and a Python API.", image: "project-resumeai.svg", imageAlt: "Concept illustration of a resume document being matched to a job description", tech: ["React", "TypeScript", "FastAPI", "Python"], repo: "" },
+    { name: "KTU Mate", subtitle: "AI academic assistant", status: "In Progress", description: "A study assistant concept for KTU learners, with subject-based support, voice interaction, a whiteboard, and study and chat modes.", focus: "A team project exploring AI-supported learning experiences.", image: "project-ktu-mate.svg", imageAlt: "Concept illustration of study notes, a book, and an AI chat bubble", tech: ["AI", "Education", "Voice"], repo: "" },
+    { name: "Plant Disease Detection", subtitle: "Computer vision for plant health", status: "Project", description: "A plant leaf image classifier using MobileNetV2 transfer learning, with Grad-CAM visualizations to help explain model predictions.", focus: "The application also explores infection severity and AI-generated treatment suggestions.", image: "project-plant-disease.svg", imageAlt: "Concept illustration of a leaf under a computer vision scan", tech: ["Python", "MobileNetV2", "Transfer Learning", "Grad-CAM"], repo: "" },
+    { name: "ReviewLens", subtitle: "Fake review detection", status: "Project", description: "A text classifier that uses TF-IDF unigram and bigram features with Logistic Regression to identify potentially fake reviews.", focus: "Evaluated on 40,432 reviews with a 20% held-out validation split.", image: "project-review-detection.svg", imageAlt: "Concept illustration of a product review being checked for suspicious language", tech: ["Python", "TF-IDF", "Logistic Regression", "NLP"], repo: "" }
   ],
   research: [
     { title: "Natural Language Processing", description: "Language representation, semantic understanding, and how language models behave." },
@@ -21,12 +21,13 @@ window.PORTFOLIO = {
     { title: "Large Language Models", description: "LLMs, prompting, evaluation, hallucination, and reliability." }
   ],
   experience: [
-    { date: "PART-TIME", organization: "Pencil Maths", role: "Mathematics Tutor · UK students", description: "Part-time mathematics tutoring for students in the UK." },
-    { date: "MAR 2025 — 2026", organization: "IEDC VISAT", role: "Operations Lead & IIC Head", description: "Operations and coordination responsibilities. Add a concise verified contribution before publishing." },
-    { date: "2023 — 2025", organization: "IEDC VISAT", role: "Deputy Operations Officer", description: "Supported operations. Add a concise verified contribution before publishing." },
-    { date: "JUN — SEP 2025", organization: "ALGON", role: "Program Management Intern", description: "Program management internship. Add verified scope or outcomes before publishing." },
-    { date: "2024 — PRESENT", organization: "VISAT College Union", role: "Joint Secretary", description: "Tenure is marked for verification in the supplied brief; confirm dates before publishing." },
-    { date: "2023 · 2024 · 2025", organization: "NASA Space Apps Challenge", role: "Sub-Lead / Volunteer", description: "Participation across three years. Confirm role and contributions for each event before publishing." }
+    { date: "2024 — PRESENT", organization: "Pencil Maths", role: "Mathematics Tutor · UK students", description: "Part-time maths tutoring, helping students build confidence and strengthen their problem-solving skills." },
+    { date: "2025 — 2026", organization: "IEDC VISAT", role: "Operations Lead & IIC Head", description: "Led operations and supported innovation and entrepreneurship activities at VISAT." },
+    { date: "2023 — 2025", organization: "IEDC VISAT", role: "Deputy Operations Lead", description: "Coordinated events and operations for programmes serving 200+ participants." },
+    { date: "JUN — SEP 2025", organization: "Algon Solutions", role: "Program Management Intern", description: "Supported programme planning and coordination during a summer internship." },
+    { date: "2024 — 2025", organization: "VISAT College Union", role: "Joint Secretary", description: "Helped organize and coordinate student and campus events." },
+    { date: "2023 · 2024 · 2025", organization: "NASA Space Apps Challenge", role: "Sub-Lead / Volunteer", description: "Supported event planning and logistics for programmes with 500+ participants." },
+    { date: "2024", organization: "Genzee Technologies", role: "Robotics, AI & Embedded Systems Intern", description: "Internship experience working across robotics, AI, and embedded systems." }
   ],
   beyond: [
     { title: "Sport", description: "Placed 2nd and 3rd in sprint events." },
